@@ -50,7 +50,10 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
 </table>
 
 Additional renders in `renders/`:
+- [`renders/sf-public-safety-pulse.jpg`](renders/sf-public-safety-pulse.jpg) — [SF Public Safety Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#sf-public-safety-pulse), Fire/EMS calls and SFPD incident reports over SoMa
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
+- [`renders/street-tree-canopy.jpg`](renders/street-tree-canopy.jpg) — street-tree species and neighborhood guides around Alamo Square and the Lower Haight
+- [`renders/street-tree-canopy-close.jpg`](renders/street-tree-canopy-close.jpg) — close-up of the low-poly crowns and terrain at Alamo Square
 - [`renders/downtown-zoning-live-before-after.jpg`](renders/downtown-zoning-live-before-after.jpg) — Live zoning layers before and during a camera pan
 
 All renders are 960×540 progressive JPEGs ready for embedding via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
