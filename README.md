@@ -38,4 +38,14 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
 Additional renders in `renders/`:
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
 
-All renders are 960×540 progressive JPEGs ready for embedding via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
+The renders above are 960×540 progressive JPEGs.
+
+### Housing permits and affordable housing (1920×1080 PNG)
+
+- [Central SF overview](renders/sf-permits-housing-overview.png)
+- [SoMa](renders/sf-permits-housing-soma.png)
+- [Mission](renders/sf-permits-housing-mission.png)
+
+Warm diamond columns show proposed net housing gains on selected permits; cool hexagonal columns show units in the MOHCD affordable housing pipeline. Column heights encode unit counts, not building heights. Made with the `sf-permits-housing` scene in [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter).
+
+Embed any render via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
