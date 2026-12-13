@@ -37,5 +37,7 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
 
 Additional renders in `renders/`:
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
+- [`renders/street-tree-canopy.jpg`](renders/street-tree-canopy.jpg) — street-tree species and neighborhood guides around Alamo Square and the Lower Haight
+- [`renders/street-tree-canopy-close.jpg`](renders/street-tree-canopy-close.jpg) — close-up of the low-poly crowns and terrain at Alamo Square
 
 All renders are 960×540 progressive JPEGs ready for embedding via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
