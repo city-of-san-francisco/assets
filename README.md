@@ -33,9 +33,24 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
       <sub>Golden Gate Park</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="renders/downtown-zoning.jpg"><img src="renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /></a><br />
+      <sub>Downtown Zoning</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/downtown-zoning-closeup.jpg"><img src="renders/downtown-zoning-closeup.jpg" alt="Close-up of translucent height envelopes and color-coded buildings" width="280" /></a><br />
+      <sub>Downtown Zoning Close-Up</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/civic-pulse-overview-and-zoom.jpg"><img src="renders/civic-pulse-overview-and-zoom.jpg" alt="Overview and low-angle views of development projects and 311 cases in SoMa" width="280" /></a><br />
+      <sub>Civic Pulse</sub>
+    </td>
+  </tr>
 </table>
 
 Additional renders in `renders/`:
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
+- [`renders/downtown-zoning-live-before-after.jpg`](renders/downtown-zoning-live-before-after.jpg) — Live zoning layers before and during a camera pan
 
 All renders are 960×540 progressive JPEGs ready for embedding via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
