@@ -35,6 +35,20 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
   </tr>
   <tr>
     <td align="center" width="33%">
+      <a href="renders/downtown-zoning.jpg"><img src="renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /></a><br />
+      <sub>Downtown Zoning</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/downtown-zoning-closeup.jpg"><img src="renders/downtown-zoning-closeup.jpg" alt="Close-up of translucent height envelopes and color-coded buildings" width="280" /></a><br />
+      <sub>Downtown Zoning Close-Up</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/civic-pulse-overview-and-zoom.jpg"><img src="renders/civic-pulse-overview-and-zoom.jpg" alt="Overview and low-angle views of development projects and 311 cases in SoMa" width="280" /></a><br />
+      <sub>Civic Pulse</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
       <a href="renders/embarcadero-flood-baseline.jpg"><img src="renders/embarcadero-flood-baseline.jpg" alt="Embarcadero and Ferry Building baseline MHHW tide" width="280" /></a><br />
       <sub>Embarcadero Flood — Baseline (+0.95 m)</sub>
     </td>
@@ -54,6 +68,19 @@ Additional renders in `renders/`:
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
 - [`renders/street-tree-canopy.jpg`](renders/street-tree-canopy.jpg) — street-tree species and neighborhood guides around Alamo Square and the Lower Haight
 - [`renders/street-tree-canopy-close.jpg`](renders/street-tree-canopy-close.jpg) — close-up of the low-poly crowns and terrain at Alamo Square
+- [`renders/downtown-zoning-live-before-after.jpg`](renders/downtown-zoning-live-before-after.jpg) — Live zoning layers before and during a camera pan
 - [`renders/embarcadero-flood-ferry-plaza.jpg`](renders/embarcadero-flood-ferry-plaza.jpg) — Ferry Building plaza and Market Street under +3.70 m storm surge
 
-All renders are 960×540 progressive JPEGs ready for embedding via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
+The renders above are 960×540 progressive JPEGs.
+
+### Housing permits and affordable housing (1920×1080 PNG)
+
+- [Central SF overview](renders/sf-permits-housing-overview.png)
+- [SoMa](renders/sf-permits-housing-soma.png)
+- [Mission](renders/sf-permits-housing-mission.png)
+- [Toward downtown](renders/sf-permits-housing-hero.png)
+- [Mission Bay corridor](renders/sf-permits-housing-waterfront.png)
+
+Warm diamond columns show proposed net housing gains on selected permits; cool hexagonal columns show units in the MOHCD affordable housing pipeline. The status legend is shown on each render. Column heights encode unit counts, not building heights. Made with the `sf-permits-housing` scene in [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter) using live DataSF records and Terrarium elevation.
+
+Embed any render via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
