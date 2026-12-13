@@ -40,5 +40,8 @@ Additional renders in `renders/`:
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
 - [`renders/street-tree-canopy.jpg`](renders/street-tree-canopy.jpg) — street-tree species and neighborhood guides around Alamo Square and the Lower Haight
 - [`renders/street-tree-canopy-close.jpg`](renders/street-tree-canopy-close.jpg) — close-up of the low-poly crowns and terrain at Alamo Square
+- [`renders/bay-wheels.jpg`](renders/bay-wheels.jpg) — [Bay Wheels Bikeshare Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#bay-wheels-bikeshare-pulse), live GBFS 2.3 classic bike, pulsing e-bike, and open dock stacks over Downtown San Francisco
+- [`renders/bay-wheels-embarcadero.jpg`](renders/bay-wheels-embarcadero.jpg) — Bay Wheels corridor view along the Embarcadero and Market Street green bikeways
+- [`renders/bay-wheels-soma.jpg`](renders/bay-wheels-soma.jpg) — Bay Wheels SoMa & Caltrain hub view with stacked fleet availability and bikeways
 
 All renders are 960×540 progressive JPEGs ready for embedding via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
