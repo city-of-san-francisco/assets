@@ -33,9 +33,24 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
       <sub>Golden Gate Park</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="renders/embarcadero-flood-baseline.jpg"><img src="renders/embarcadero-flood-baseline.jpg" alt="Embarcadero and Ferry Building baseline MHHW tide" width="280" /></a><br />
+      <sub>Embarcadero Flood — Baseline (+0.95 m)</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/embarcadero-flood-storm-surge.jpg"><img src="renders/embarcadero-flood-storm-surge.jpg" alt="Embarcadero 66-inch SLR plus 100-year storm surge" width="280" /></a><br />
+      <sub>Embarcadero Flood — 66" SLR + Storm (+3.70 m)</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/embarcadero-flood-extreme.jpg"><img src="renders/embarcadero-flood-extreme.jpg" alt="Embarcadero extreme coastal surge inundation" width="280" /></a><br />
+      <sub>Embarcadero Flood — Extreme Surge (+4.60 m)</sub>
+    </td>
+  </tr>
 </table>
 
 Additional renders in `renders/`:
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
+- [`renders/embarcadero-flood-ferry-plaza.jpg`](renders/embarcadero-flood-ferry-plaza.jpg) — Ferry Building plaza and Market Street under +3.70 m storm surge
 
 All renders are 960×540 progressive JPEGs ready for embedding via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
