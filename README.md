@@ -45,7 +45,9 @@ The renders above are 960×540 progressive JPEGs.
 - [Central SF overview](renders/sf-permits-housing-overview.png)
 - [SoMa](renders/sf-permits-housing-soma.png)
 - [Mission](renders/sf-permits-housing-mission.png)
+- [Toward downtown](renders/sf-permits-housing-hero.png)
+- [Mission Bay corridor](renders/sf-permits-housing-waterfront.png)
 
-Warm diamond columns show proposed net housing gains on selected permits; cool hexagonal columns show units in the MOHCD affordable housing pipeline. Column heights encode unit counts, not building heights. Made with the `sf-permits-housing` scene in [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter).
+Warm diamond columns show proposed net housing gains on selected permits; cool hexagonal columns show units in the MOHCD affordable housing pipeline. The status legend is shown on each render. Column heights encode unit counts, not building heights. Made with the `sf-permits-housing` scene in [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter) using live DataSF records and Terrarium elevation.
 
 Embed any render via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
