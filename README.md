@@ -47,6 +47,20 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
       <sub>Civic Pulse</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="renders/embarcadero-flood-baseline.jpg"><img src="renders/embarcadero-flood-baseline.jpg" alt="Embarcadero and Ferry Building baseline MHHW tide" width="280" /></a><br />
+      <sub>Embarcadero Flood — Baseline (+0.95 m)</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/embarcadero-flood-storm-surge.jpg"><img src="renders/embarcadero-flood-storm-surge.jpg" alt="Embarcadero 66-inch SLR plus 100-year storm surge" width="280" /></a><br />
+      <sub>Embarcadero Flood — 66" SLR + Storm (+3.70 m)</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/embarcadero-flood-extreme.jpg"><img src="renders/embarcadero-flood-extreme.jpg" alt="Embarcadero extreme coastal surge inundation" width="280" /></a><br />
+      <sub>Embarcadero Flood — Extreme Surge (+4.60 m)</sub>
+    </td>
+  </tr>
 </table>
 
 Additional renders in `renders/`:
@@ -58,6 +72,7 @@ Additional renders in `renders/`:
 - [`renders/bay-wheels.jpg`](renders/bay-wheels.jpg) — [Bay Wheels Bikeshare Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#bay-wheels-bikeshare-pulse), live GBFS 2.3 classic bike, pulsing e-bike, and open dock stacks over Downtown San Francisco
 - [`renders/bay-wheels-embarcadero.jpg`](renders/bay-wheels-embarcadero.jpg) — Bay Wheels corridor view along the Embarcadero and Market Street green bikeways
 - [`renders/bay-wheels-soma.jpg`](renders/bay-wheels-soma.jpg) — Bay Wheels SoMa & Caltrain hub view with stacked fleet availability and bikeways
+- [`renders/embarcadero-flood-ferry-plaza.jpg`](renders/embarcadero-flood-ferry-plaza.jpg) — Ferry Building plaza and Market Street under +3.70 m storm surge
 
 The renders above are 960×540 progressive JPEGs.
 
