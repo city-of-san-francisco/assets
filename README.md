@@ -117,7 +117,23 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
       <sub>Marina Flood — Extreme Surge (+4.60 m)</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="renders/prop-k-park-shadows.jpg"><img src="renders/prop-k-park-shadows.jpg" alt="Spring equinox building shadows on park surfaces in Downtown and SoMa" width="280" /></a><br />
+      <sub>Prop K — Spring Overview</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/prop-k-salesforce-park.jpg"><img src="renders/prop-k-salesforce-park.jpg" alt="Summer building shadows on the raised Salesforce Park deck" width="280" /></a><br />
+      <sub>Prop K — Salesforce Park in Summer</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/prop-k-yerba-buena.jpg"><img src="renders/prop-k-yerba-buena.jpg" alt="Winter building shadows across Yerba Buena Gardens" width="280" /></a><br />
+      <sub>Prop K — Yerba Buena Gardens in Winter</sub>
+    </td>
+  </tr>
 </table>
+
+The [Prop K park shadow simulation](https://github.com/city-of-san-francisco/vim3d-sf-starter#prop-k-park-shadows) uses DataSF LiDAR heights. Green shows direct sun; indigo shows modeled building shade. Park boundaries: DataSF and © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 Additional renders in `renders/`:
 - [`renders/sf-public-safety-pulse.jpg`](renders/sf-public-safety-pulse.jpg) — [SF Public Safety Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#sf-public-safety-pulse), Fire/EMS calls and SFPD incident reports over SoMa
