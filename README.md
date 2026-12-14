@@ -53,12 +53,12 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
       <sub>Civic Pulse</sub>
     </td>
     <td align="center" width="33%">
-      <a href="renders/street-tree-canopy.jpg"><img src="renders/street-tree-canopy.jpg" alt="Street tree canopy in Alamo Square and the Lower Haight" width="280" /></a><br />
-      <sub>Street Tree Canopy</sub>
+      <a href="renders/sf-311-pulse.jpg"><img src="renders/sf-311-pulse.jpg" alt="Live 311 case clusters across the Mission, Tenderloin, and SoMa" width="280" /></a><br />
+      <sub>SF 311 Pulse</sub>
     </td>
     <td align="center" width="33%">
-      <a href="renders/street-tree-canopy-close.jpg"><img src="renders/street-tree-canopy-close.jpg" alt="Close-up of low-poly tree crowns over the neighborhood terrain" width="280" /></a><br />
-      <sub>Street Tree Canopy Close-Up</sub>
+      <a href="renders/sf-public-safety-pulse.jpg"><img src="renders/sf-public-safety-pulse.jpg" alt="Fire and EMS calls and police incident reports over SoMa" width="280" /></a><br />
+      <sub>SF Public Safety Pulse</sub>
     </td>
   </tr>
   <tr>
@@ -138,6 +138,8 @@ The [Prop K park shadow simulation](https://github.com/city-of-san-francisco/vim
 Additional renders in `renders/`:
 - [`renders/sf-public-safety-pulse.jpg`](renders/sf-public-safety-pulse.jpg) — [SF Public Safety Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#sf-public-safety-pulse), Fire/EMS calls and SFPD incident reports over SoMa
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
+- [`renders/street-tree-canopy.jpg`](renders/street-tree-canopy.jpg) — street-tree species and neighborhood guides around Alamo Square and the Lower Haight
+- [`renders/street-tree-canopy-close.jpg`](renders/street-tree-canopy-close.jpg) — close-up of the low-poly crowns and terrain at Alamo Square
 - [`renders/bay-wheels.jpg`](renders/bay-wheels.jpg) — [Bay Wheels Bikeshare Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#bay-wheels-bikeshare-pulse), live GBFS 2.3 classic bike, pulsing e-bike, and open dock stacks over Downtown San Francisco
 - [`renders/bay-wheels-embarcadero.jpg`](renders/bay-wheels-embarcadero.jpg) — Bay Wheels corridor view along the Embarcadero and Market Street green bikeways
 - [`renders/bay-wheels-soma.jpg`](renders/bay-wheels-soma.jpg) — Bay Wheels SoMa & Caltrain hub view with stacked fleet availability and bikeways
