@@ -34,23 +34,31 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="renders/downtown-zoning.jpg"><img src="renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /></a><br />
       <sub>Downtown Zoning</sub>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="renders/downtown-zoning-closeup.jpg"><img src="renders/downtown-zoning-closeup.jpg" alt="Close-up of translucent height envelopes and color-coded buildings" width="280" /></a><br />
       <sub>Downtown Zoning Close-Up</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="renders/downtown-zoning-live-before-after.jpg"><img src="renders/downtown-zoning-live-before-after.jpg" alt="Live zoning layers before and during a camera pan" width="280" /></a><br />
       <sub>Live Zoning While Panning</sub>
     </td>
-    <td align="center" width="50%">
+  </tr>
+  <tr>
+    <td align="center" width="33%">
       <a href="renders/civic-pulse-overview-and-zoom.jpg"><img src="renders/civic-pulse-overview-and-zoom.jpg" alt="Overview and low-angle views of development projects and 311 cases in SoMa" width="280" /></a><br />
       <sub>Civic Pulse</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/street-tree-canopy.jpg"><img src="renders/street-tree-canopy.jpg" alt="Street tree canopy in Alamo Square and the Lower Haight" width="280" /></a><br />
+      <sub>Street Tree Canopy</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/street-tree-canopy-close.jpg"><img src="renders/street-tree-canopy-close.jpg" alt="Close-up of low-poly tree crowns over the neighborhood terrain" width="280" /></a><br />
+      <sub>Street Tree Canopy Close-Up</sub>
     </td>
   </tr>
   <tr>
@@ -67,13 +75,27 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
       <sub>Embarcadero Flood — Extreme Surge (+4.60 m)</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="renders/prop-k-park-shadows.jpg"><img src="renders/prop-k-park-shadows.jpg" alt="Spring equinox building shadows on park surfaces in Downtown and SoMa" width="280" /></a><br />
+      <sub>Prop K — Spring Overview</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/prop-k-salesforce-park.jpg"><img src="renders/prop-k-salesforce-park.jpg" alt="Summer building shadows on the raised Salesforce Park deck" width="280" /></a><br />
+      <sub>Prop K — Salesforce Park in Summer</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/prop-k-yerba-buena.jpg"><img src="renders/prop-k-yerba-buena.jpg" alt="Winter building shadows across Yerba Buena Gardens" width="280" /></a><br />
+      <sub>Prop K — Yerba Buena Gardens in Winter</sub>
+    </td>
+  </tr>
 </table>
+
+The [Prop K park shadow simulation](https://github.com/city-of-san-francisco/vim3d-sf-starter#prop-k-park-shadows) uses DataSF LiDAR heights. Green shows direct sun; indigo shows modeled building shade. Park boundaries: DataSF and © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 Additional renders in `renders/`:
 - [`renders/sf-public-safety-pulse.jpg`](renders/sf-public-safety-pulse.jpg) — [SF Public Safety Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#sf-public-safety-pulse), Fire/EMS calls and SFPD incident reports over SoMa
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
-- [`renders/street-tree-canopy.jpg`](renders/street-tree-canopy.jpg) — street-tree species and neighborhood guides around Alamo Square and the Lower Haight
-- [`renders/street-tree-canopy-close.jpg`](renders/street-tree-canopy-close.jpg) — close-up of the low-poly crowns and terrain at Alamo Square
 - [`renders/bay-wheels.jpg`](renders/bay-wheels.jpg) — [Bay Wheels Bikeshare Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#bay-wheels-bikeshare-pulse), live GBFS 2.3 classic bike, pulsing e-bike, and open dock stacks over Downtown San Francisco
 - [`renders/bay-wheels-embarcadero.jpg`](renders/bay-wheels-embarcadero.jpg) — Bay Wheels corridor view along the Embarcadero and Market Street green bikeways
 - [`renders/bay-wheels-soma.jpg`](renders/bay-wheels-soma.jpg) — Bay Wheels SoMa & Caltrain hub view with stacked fleet availability and bikeways
