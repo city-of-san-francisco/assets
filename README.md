@@ -1,6 +1,6 @@
 # San Francisco Data Assets
 
-Hosted media assets for [San Francisco Data](https://github.com/city-of-san-francisco) READMEs and [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter).
+Hosted media assets for [San Francisco Data](https://github.com/san-francisco-data) READMEs and [vim3d-sf-starter](https://github.com/san-francisco-data/vim3d-sf-starter).
 
 ## 3D Scene Renders (`renders/`)
 
@@ -133,14 +133,14 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
   </tr>
 </table>
 
-The [Prop K park shadow simulation](https://github.com/city-of-san-francisco/vim3d-sf-starter#prop-k-park-shadows) uses DataSF LiDAR heights. Green shows direct sun; indigo shows modeled building shade. Park boundaries: DataSF and © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+The [Prop K park shadow simulation](https://github.com/san-francisco-data/vim3d-sf-starter#prop-k-park-shadows) uses DataSF LiDAR heights. Green shows direct sun; indigo shows modeled building shade. Park boundaries: DataSF and © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 Additional renders in `renders/`:
-- [`renders/sf-public-safety-pulse.jpg`](renders/sf-public-safety-pulse.jpg) — [SF Public Safety Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#sf-public-safety-pulse), Fire/EMS calls and SFPD incident reports over SoMa
+- [`renders/sf-public-safety-pulse.jpg`](renders/sf-public-safety-pulse.jpg) — [SF Public Safety Pulse](https://github.com/san-francisco-data/vim3d-sf-starter#sf-public-safety-pulse), Fire/EMS calls and SFPD incident reports over SoMa
 - [`renders/sutro-tower.jpg`](renders/sutro-tower.jpg) — Sutro Tower on Twin Peaks
 - [`renders/street-tree-canopy.jpg`](renders/street-tree-canopy.jpg) — street-tree species and neighborhood guides around Alamo Square and the Lower Haight
 - [`renders/street-tree-canopy-close.jpg`](renders/street-tree-canopy-close.jpg) — close-up of the low-poly crowns and terrain at Alamo Square
-- [`renders/bay-wheels.jpg`](renders/bay-wheels.jpg) — [Bay Wheels Bikeshare Pulse](https://github.com/city-of-san-francisco/vim3d-sf-starter#bay-wheels-bikeshare-pulse), live GBFS 2.3 classic bike, pulsing e-bike, and open dock stacks over Downtown San Francisco
+- [`renders/bay-wheels.jpg`](renders/bay-wheels.jpg) — [Bay Wheels Bikeshare Pulse](https://github.com/san-francisco-data/vim3d-sf-starter#bay-wheels-bikeshare-pulse), live GBFS 2.3 classic bike, pulsing e-bike, and open dock stacks over Downtown San Francisco
 - [`renders/bay-wheels-embarcadero.jpg`](renders/bay-wheels-embarcadero.jpg) — Bay Wheels corridor view along the Embarcadero and Market Street green bikeways
 - [`renders/bay-wheels-soma.jpg`](renders/bay-wheels-soma.jpg) — Bay Wheels SoMa & Caltrain hub view with stacked fleet availability and bikeways
 - [`renders/embarcadero-flood-ferry-plaza.jpg`](renders/embarcadero-flood-ferry-plaza.jpg) — Ferry Building plaza and Market Street under +3.70 m storm surge
@@ -155,7 +155,7 @@ The renders above are 960×540 progressive JPEGs.
 - [Toward downtown](renders/sf-permits-housing-hero.png)
 - [Mission Bay corridor](renders/sf-permits-housing-waterfront.png)
 
-Warm diamond columns show proposed net housing gains on selected permits; cool hexagonal columns show units in the MOHCD affordable housing pipeline. The status legend is shown on each render. Column heights encode unit counts, not building heights. Made with the `sf-permits-housing` scene in [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter) using live DataSF records and Terrarium elevation.
+Warm diamond columns show proposed net housing gains on selected permits; cool hexagonal columns show units in the MOHCD affordable housing pipeline. The status legend is shown on each render. Column heights encode unit counts, not building heights. Made with the `sf-permits-housing` scene in [vim3d-sf-starter](https://github.com/san-francisco-data/vim3d-sf-starter) using live DataSF records and Terrarium elevation.
 
 ### Seismic liquefaction and soft-story retrofits
 
@@ -176,8 +176,8 @@ Warm diamond columns show proposed net housing gains on selected permits; cool h
   </tr>
 </table>
 
-From the [Vim3D starter scene](https://github.com/city-of-san-francisco/vim3d-sf-starter#seismic-liquefaction-and-soft-story-retrofits). Amber ground is a mapped liquefaction zone. Buildings show DataSF retrofit status: teal = complete, red = non-compliant, lavender = newly added, pale yellow = other or missing status, and gray = no matching record.
+From the [Vim3D starter scene](https://github.com/san-francisco-data/vim3d-sf-starter#seismic-liquefaction-and-soft-story-retrofits). Amber ground is a mapped liquefaction zone. Buildings show DataSF retrofit status: teal = complete, red = non-compliant, lavender = newly added, pale yellow = other or missing status, and gray = no matching record.
 
 Modified from California Geological Survey, Webservice of Official Map of Seismic Hazard Zones (2018).
 
-Embed any render via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
+Embed any render via `https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/<filename>`.
