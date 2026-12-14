@@ -180,4 +180,25 @@ From the [Vim3D starter scene](https://github.com/san-francisco-data/vim3d-sf-st
 
 Modified from California Geological Survey, Webservice of Official Map of Seismic Hazard Zones (2018).
 
+### Section-cut architectural drawing mode
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="renders/drawing-axon-cut.jpg"><img src="renders/drawing-axon-cut.jpg" alt="Architectural paper-tone section-cut axonometric of city-builder" width="280" /></a><br />
+      <sub>Architectural Axon Cut</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/drawing-blueprint.jpg"><img src="renders/drawing-blueprint.jpg" alt="Blueprint cyanotype section-cut axonometric of city-builder" width="280" /></a><br />
+      <sub>Blueprint Preset</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/drawing-ferry-building.jpg"><img src="renders/drawing-ferry-building.jpg" alt="Architectural drawing of the Ferry Building with object-ID outlines" width="280" /></a><br />
+      <sub>Ferry Building Drawing</sub>
+    </td>
+  </tr>
+</table>
+
+Rendered natively from `.vim3d` scenes with `pnpm render <scene> --drawing` using `@vim3d/threejs` `createFrameRenderer` + `composeRenderPlugins` (`createStudioLightingPlugin`, `createSectionCutPlugin`, `createOutlinePlugin`, and paper-tone overrides).
+
 Embed any render via `https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/<filename>`.
