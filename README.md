@@ -53,6 +53,16 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
       <sub>Civic Pulse</sub>
     </td>
     <td align="center" width="33%">
+      <a href="renders/sf-311-pulse.jpg"><img src="renders/sf-311-pulse.jpg" alt="Live 311 case clusters across the Mission, Tenderloin, and SoMa" width="280" /></a><br />
+      <sub>SF 311 Pulse</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/sf-public-safety-pulse.jpg"><img src="renders/sf-public-safety-pulse.jpg" alt="Fire and EMS calls and police incident reports over SoMa" width="280" /></a><br />
+      <sub>SF Public Safety Pulse</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
       <a href="renders/embarcadero-flood-baseline.jpg"><img src="renders/embarcadero-flood-baseline.jpg" alt="Embarcadero and Ferry Building baseline MHHW tide" width="280" /></a><br />
       <sub>Embarcadero Flood — Baseline (+0.95 m)</sub>
     </td>
@@ -60,14 +70,10 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
       <a href="renders/embarcadero-flood-storm-surge.jpg"><img src="renders/embarcadero-flood-storm-surge.jpg" alt="Embarcadero 66-inch SLR plus 100-year storm surge" width="280" /></a><br />
       <sub>Embarcadero Flood — 66" SLR + Storm (+3.70 m)</sub>
     </td>
-  </tr>
-  <tr>
     <td align="center" width="33%">
       <a href="renders/embarcadero-flood-extreme.jpg"><img src="renders/embarcadero-flood-extreme.jpg" alt="Embarcadero extreme coastal surge inundation" width="280" /></a><br />
       <sub>Embarcadero Flood — Extreme Surge (+4.60 m)</sub>
     </td>
-    <td align="center" width="33%">&nbsp;</td>
-    <td align="center" width="33%">&nbsp;</td>
   </tr>
   <tr>
     <td align="center" width="33%">
