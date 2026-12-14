@@ -141,4 +141,27 @@ The renders above are 960×540 progressive JPEGs.
 
 Warm diamond columns show proposed net housing gains on selected permits; cool hexagonal columns show units in the MOHCD affordable housing pipeline. The status legend is shown on each render. Column heights encode unit counts, not building heights. Made with the `sf-permits-housing` scene in [vim3d-sf-starter](https://github.com/city-of-san-francisco/vim3d-sf-starter) using live DataSF records and Terrarium elevation.
 
+### Seismic liquefaction and soft-story retrofits
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <a href="renders/sf-seismic-overview.jpg"><img src="renders/sf-seismic-overview.jpg" alt="Oblique view of liquefaction zones and colored building footprints in the Marina and Cow Hollow" width="280" /></a><br />
+      <sub>District overview</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/sf-seismic-plan.jpg"><img src="renders/sf-seismic-plan.jpg" alt="North-up view of mapped liquefaction zones and retrofit status" width="280" /></a><br />
+      <sub>North-up map</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/sf-seismic-detail.jpg"><img src="renders/sf-seismic-detail.jpg" alt="Low view of retrofit status and the draped hazard layer" width="280" /></a><br />
+      <sub>Marina detail</sub>
+    </td>
+  </tr>
+</table>
+
+From the [Vim3D starter scene](https://github.com/city-of-san-francisco/vim3d-sf-starter#seismic-liquefaction-and-soft-story-retrofits). Amber ground is a mapped liquefaction zone. Buildings show DataSF retrofit status: teal = complete, red = non-compliant, lavender = newly added, pale yellow = other or missing status, and gray = no matching record.
+
+Modified from California Geological Survey, Webservice of Official Map of Seismic Hazard Zones (2018).
+
 Embed any render via `https://raw.githubusercontent.com/city-of-san-francisco/assets/main/renders/<filename>`.
