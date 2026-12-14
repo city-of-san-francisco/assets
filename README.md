@@ -34,23 +34,31 @@ Hosted media assets for [San Francisco Data](https://github.com/city-of-san-fran
     </td>
   </tr>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="renders/downtown-zoning.jpg"><img src="renders/downtown-zoning.jpg" alt="Downtown zoning districts and translucent height envelopes" width="280" /></a><br />
       <sub>Downtown Zoning</sub>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="renders/downtown-zoning-closeup.jpg"><img src="renders/downtown-zoning-closeup.jpg" alt="Close-up of translucent height envelopes and color-coded buildings" width="280" /></a><br />
       <sub>Downtown Zoning Close-Up</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="renders/downtown-zoning-live-before-after.jpg"><img src="renders/downtown-zoning-live-before-after.jpg" alt="Live zoning layers before and during a camera pan" width="280" /></a><br />
       <sub>Live Zoning While Panning</sub>
     </td>
-    <td align="center" width="50%">
+  </tr>
+  <tr>
+    <td align="center" width="33%">
       <a href="renders/civic-pulse-overview-and-zoom.jpg"><img src="renders/civic-pulse-overview-and-zoom.jpg" alt="Overview and low-angle views of development projects and 311 cases in SoMa" width="280" /></a><br />
       <sub>Civic Pulse</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/sf-311-pulse.jpg"><img src="renders/sf-311-pulse.jpg" alt="Live 311 case clusters across the Mission, Tenderloin, and SoMa" width="280" /></a><br />
+      <sub>SF 311 Pulse</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="renders/sf-public-safety-pulse.jpg"><img src="renders/sf-public-safety-pulse.jpg" alt="Fire and EMS calls and police incident reports over SoMa" width="280" /></a><br />
+      <sub>SF Public Safety Pulse</sub>
     </td>
   </tr>
   <tr>
