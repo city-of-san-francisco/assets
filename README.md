@@ -1,6 +1,6 @@
 # San Francisco Data Assets
 
-Hosted media assets for [San Francisco Data](https://github.com/san-francisco-data) READMEs and [sf-3d](https://github.com/san-francisco-data/sf-3d).
+Hosted media assets for [San Francisco Data](https://github.com/san-francisco-data) READMEs and [3D San Francisco](https://github.com/san-francisco-data/sf-3d).
 
 ## 3D Scene Renders (`renders/`)
 
@@ -155,7 +155,7 @@ The renders above are 960×540 progressive JPEGs.
 - [Toward downtown](renders/sf-permits-housing-hero.png)
 - [Mission Bay corridor](renders/sf-permits-housing-waterfront.png)
 
-Warm diamond columns show proposed net housing gains on selected permits; cool hexagonal columns show units in the MOHCD affordable housing pipeline. The status legend is shown on each render. Column heights encode unit counts, not building heights. Made with the `sf-permits-housing` scene in [sf-3d](https://github.com/san-francisco-data/sf-3d) using live DataSF records and Terrarium elevation.
+Warm diamond columns show proposed net housing gains on selected permits; cool hexagonal columns show units in the MOHCD affordable housing pipeline. The status legend is shown on each render. Column heights encode unit counts, not building heights. Made with the `sf-permits-housing` scene in [3D San Francisco](https://github.com/san-francisco-data/sf-3d) using live DataSF records and Terrarium elevation.
 
 ### Seismic liquefaction and soft-story retrofits
 
@@ -176,7 +176,7 @@ Warm diamond columns show proposed net housing gains on selected permits; cool h
   </tr>
 </table>
 
-From the [3D starter scene](https://github.com/san-francisco-data/sf-3d#seismic-liquefaction-and-soft-story-retrofits). Amber ground is a mapped liquefaction zone. Buildings show DataSF retrofit status: teal = complete, red = non-compliant, lavender = newly added, pale yellow = other or missing status, and gray = no matching record.
+From the [3D San Francisco scene](https://github.com/san-francisco-data/sf-3d#seismic-liquefaction-and-soft-story-retrofits). Amber ground is a mapped liquefaction zone. Buildings show DataSF retrofit status: teal = complete, red = non-compliant, lavender = newly added, pale yellow = other or missing status, and gray = no matching record.
 
 Modified from California Geological Survey, Webservice of Official Map of Seismic Hazard Zones (2018).
 
