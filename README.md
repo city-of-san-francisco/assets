@@ -199,8 +199,8 @@ Modified from California Geological Survey, Webservice of Official Map of Seismi
   </tr>
 </table>
 
-Rendered natively from `.vim3d` scenes with `pnpm render <scene> --drawing` using `@vim3d/threejs` `createFrameRenderer` + `composeRenderPlugins` (`createStudioLightingPlugin`, `createSectionCutPlugin`, `createOutlinePlugin`, and paper-tone overrides).
+Rendered natively from `.c3d` scenes with `pnpm render <scene> --drawing` using `@constructive-3d/threejs` `createFrameRenderer` + `composeRenderPlugins` (`createStudioLightingPlugin`, `createSectionCutPlugin`, `createOutlinePlugin`, and paper-tone overrides).
 
-In the [Vim3D scene coordinate system](https://github.com/pyramation/vim3d/blob/master/docs/SPEC.md#coordinate-system-and-units), 1 scene unit = 1 meter. For mapped scenes, +X is east, +Y is up, and −Z is north.
+In the [scene coordinate system](https://github.com/constructive-io/constructive-3d/blob/main/docs/SPEC.md#coordinate-system-and-units), 1 scene unit = 1 meter. For mapped scenes, +X is east, +Y is up, and −Z is north.
 
 Embed any render via `https://raw.githubusercontent.com/san-francisco-data/assets/main/renders/<filename>`.
